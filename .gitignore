@@ -7,3 +7,6 @@ Desktop.ini
 # 의존성 (현재 없음, 추후 대비)
 node_modules/
 .vercel/
+
+# Claude Code 로컬 설정
+.claude/
