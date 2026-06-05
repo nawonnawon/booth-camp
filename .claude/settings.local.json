@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"C:\\\\Users\\\\nawon\\\\Desktop\\\\booth-camp\\\\index.html\"; \"Opened index.html in default browser\")"
+    ]
+  }
+}
